@@ -1,10 +1,10 @@
 fileFormatVersion: 2
-guid: 8d99bc6e4c107ce4a9ccdedf34d0204d
+guid: 7d7b883e66073e04faf80fc8735f0858
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: -6400915793705764929
-    second: "ChatGPT_Image_29_\u0E1E.\u0E22._2568_05_12_42-removebg-preview_0"
+      213: -4398183398628465896
+    second: player1_0
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -178,7 +178,7 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: "ChatGPT_Image_29_\u0E1E.\u0E22._2568_05_12_42-removebg-preview_0"
+      name: player1_0
       rect:
         serializedVersion: 2
         x: 177
@@ -193,8 +193,8 @@ TextureImporter:
       physicsShape: []
       tessellationDetail: -1
       bones: []
-      spriteID: fb7faf6cff06b27a0800000000000000
-      internalID: -6400915793705764929
+      spriteID: 813eab3608386f2c0800000000000000
+      internalID: -4398183398628465896
       vertices: []
       indices: 
       edges: []
@@ -213,7 +213,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      "ChatGPT_Image_29_\u0E1E.\u0E22._2568_05_12_42-removebg-preview_0": -6400915793705764929
+      player1_0: -4398183398628465896
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
