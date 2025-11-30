@@ -5,8 +5,11 @@ public abstract class LivingEntity : MonoBehaviour
     public float maxHP = 100f;
     protected float currentHP;
 
-    // ส่งค่าไปอัปเดต UI (currentHP, maxHP)
+    // ส่งค่าไป UI
     public System.Action<float, float> OnHealthChanged;
+
+    // Event เมื่อ entity ตาย
+    public System.Action OnDie;
 
     protected virtual void Start()
     {
@@ -23,6 +26,17 @@ public abstract class LivingEntity : MonoBehaviour
 
         OnHealthChanged?.Invoke(currentHP, maxHP);
 
+        // ถ้าตาย
+        if (currentHP <= 0)
+        {
+            Die();
+        }
     }
 
+    protected virtual void Die()
+    {
+        Debug.Log($"{gameObject.name} Died!");
+
+        OnDie?.Invoke();   // ยิง event ให้คลาสลูก
+    }
 }
